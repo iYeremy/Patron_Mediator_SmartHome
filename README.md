@@ -1,6 +1,6 @@
 ## Diagrama UML
 <p align="center">
-  <img src="./img/UML.png" alt="diagram" width="600">
+  <img src="./img/uml.png" alt="diagram" width="600">
 </p>
 
 ## Ejecucion
